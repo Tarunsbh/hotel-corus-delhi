@@ -6,190 +6,182 @@
   <title>The Corus Hotel — B-49, Inner Circle, Connaught Place, New Delhi</title>
   <meta
     name="description"
-    content="Experience The Corus Hotel in the heart of Connaught Place, New Delhi. Boutique hospitality opposite Rajiv Chowk Metro Gate 1, featuring refined rooms, OTB Café & Bar, and direct access to Delhi's iconic landmarks."
+    content="Stay at The Corus Hotel in Middle Connaught Place (B-49, Inner Circle), New Delhi — opposite Rajiv Chowk Metro Gate 1. Boutique rooms, OTB Café & Bar, and minutes from India Gate, Bangla Sahib, Jantar Mantar & Old Delhi."
   />
-  <meta name="theme-color" content="#0e0c0a" />
+  <meta name="theme-color" content="#f7f3ec" />
 
-  <!-- Editorial & Architectural Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=IBM+Plex+Mono:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
-
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='24' fill='%230e0c0a'/%3E%3Ccircle cx='24' cy='24' r='19' fill='none' stroke='%23c9a467' stroke-width='1.5' stroke-opacity='0.6'/%3E%3Cpath d='M29.5 17.5a8.5 8.5 0 1 0 0 13' fill='none' stroke='%23dec087' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='24' fill='%232c1e16'/%3E%3Ccircle cx='24' cy='24' r='18' fill='none' stroke='%23c7a161' stroke-width='1.5'/%3E%3Cpath d='M29.5 17.5a8.5 8.5 0 1 0 0 13' fill='none' stroke='%23f7f3ec' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E"
   />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- Preloader Curtain -->
-  <div class="preloader" id="preloader" aria-hidden="true">
-    <div class="preloader__inner">
-      <svg class="preloader__mark" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
-        <circle cx="24" cy="24" r="20" stroke-opacity="0.45" />
-        <circle cx="24" cy="24" r="14" stroke-opacity="0.8" />
-        <path d="M29.5 17.5a8.5 8.5 0 1 0 0 13" stroke-width="1.6" stroke-linecap="round" />
-        <circle cx="24" cy="24" r="1.6" fill="currentColor" stroke="none" />
-      </svg>
-      <div class="preloader__title">The Corus</div>
-      <div class="preloader__sub">B-49 · Connaught Place · Delhi</div>
-      <div class="preloader__bar">
-        <div class="preloader__bar-fill" id="preloader-fill"></div>
-      </div>
-    </div>
+  <!-- Subtle top scroll hairline -->
+  <div class="scroll-line" aria-hidden="true">
+    <div class="scroll-line__fill" id="scroll-line-fill"></div>
   </div>
 
-  <!-- Fixed Fullscreen 3D WebGL Architectural Canvas -->
-  <div class="webgl-stage" aria-hidden="true">
-    <canvas id="webgl-scene"></canvas>
-    <div class="webgl-fallback-bg"></div>
-  </div>
-
-  <!-- Subtle Hero Photo Atmospheric Veil (fades out as you enter the 3D colonnade) -->
-  <div class="hero-photo-backdrop" id="hero-photo-backdrop" aria-hidden="true"></div>
-  <div class="vignette-layer" aria-hidden="true"></div>
-  <div class="grain-layer" aria-hidden="true"></div>
-
-  <!-- Scroll Progress Hairline -->
-  <div class="scroll-progress" aria-hidden="true">
-    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
-  </div>
-
-  <!-- Fixed Navigation Header -->
+  <!-- Fixed Cream Architectural Header -->
   <header class="site-header" id="site-header">
-    <a href="#chapter-arrival" class="brand-mark" id="brand-home-link" aria-label="The Corus Hotel Home">
-      <svg class="brand-mark__crest" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
-        <circle cx="20" cy="20" r="17" stroke-opacity="0.5" />
+    <a href="#entrance" class="brand" aria-label="The Corus Hotel Home">
+      <svg class="brand__crest" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4">
+        <circle cx="20" cy="20" r="17" stroke-opacity="0.55" />
         <circle cx="20" cy="20" r="11.5" stroke-opacity="0.85" />
-        <path d="M24.6 14.5a7 7 0 1 0 0 11" stroke-width="1.5" stroke-linecap="round" />
-        <circle cx="20" cy="20" r="1.4" fill="currentColor" stroke="none" />
+        <path d="M24.5 14.5a7 7 0 1 0 0 11" stroke-width="1.7" stroke-linecap="round" />
       </svg>
-      <span class="brand-mark__text">
-        <span class="brand-mark__name">The Corus</span>
-        <span class="brand-mark__loc">Inner Circle · New Delhi</span>
+      <span class="brand__text">
+        <span class="brand__name">The Corus</span>
+        <span class="brand__sub">B-49 · Connaught Place</span>
       </span>
     </a>
 
     <nav class="site-nav" aria-label="Primary Navigation">
-      <a href="#chapter-sanctuary" class="site-nav__link" data-chapter-link="chapter-sanctuary">Sanctuary</a>
-      <a href="#chapter-suites" class="site-nav__link" data-chapter-link="chapter-suites">Suites</a>
-      <a href="#chapter-dining" class="site-nav__link" data-chapter-link="chapter-dining">OTB Dining</a>
-      <a href="#chapter-circle" class="site-nav__link" data-chapter-link="chapter-circle">The Circle</a>
-      <a href="#chapter-reserve" class="site-nav__link" data-chapter-link="chapter-reserve">Contact</a>
+      <a href="#heritage" data-nav="heritage">The Hotel</a>
+      <a href="#rooms" data-nav="rooms">Rooms &amp; Suites</a>
+      <a href="#dining" data-nav="dining">OTB Dining</a>
+      <a href="#neighbourhood" data-nav="neighbourhood">Middle CP &amp; Nearby</a>
+      <a href="#reserve" data-nav="reserve">Contact</a>
     </nav>
 
-    <div class="nav-actions">
-      <button type="button" class="btn btn--brass btn--compact" id="nav-reserve-btn" data-open-booking="Elite Room">
-        Reserve Stay
+    <div class="nav-right">
+      <button type="button" class="btn btn--primary btn--sm" data-open-booking="Deluxe Room">
+        Book Direct
       </button>
-      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">
         <span></span>
         <span></span>
       </button>
     </div>
   </header>
 
-  <!-- Mobile Navigation Drawer -->
-  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
-    <a href="#chapter-arrival" data-mobile-link>Arrival</a>
-    <a href="#chapter-sanctuary" data-mobile-link>Sanctuary</a>
-    <a href="#chapter-suites" data-mobile-link>Suites</a>
-    <a href="#chapter-dining" data-mobile-link>OTB Dining</a>
-    <a href="#chapter-circle" data-mobile-link>The Circle</a>
-    <a href="#chapter-reserve" data-mobile-link>Contact</a>
-    <button type="button" class="btn btn--brass" id="mobile-reserve-btn" data-open-booking="Elite Room">
-      Reserve Stay
-    </button>
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <a href="#heritage" data-mobile-link>The Hotel</a>
+    <a href="#rooms" data-mobile-link>Rooms &amp; Suites</a>
+    <a href="#dining" data-mobile-link>OTB Dining</a>
+    <a href="#neighbourhood" data-mobile-link>Middle CP &amp; Nearby</a>
+    <a href="#reserve" data-mobile-link>Contact</a>
+    <button type="button" class="btn btn--primary" data-open-booking="Deluxe Room">Book Direct</button>
   </div>
 
-  <!-- Right-side Floating Chapter Navigation Rail -->
-  <aside class="chapter-rail" aria-label="Chapter progress">
-    <button type="button" class="chapter-rail__item is-active" data-target="chapter-arrival" aria-label="Chapter 01: Arrival">
-      <span class="chapter-rail__label">01 · Arrival</span>
-      <span class="chapter-rail__dot"></span>
-    </button>
-    <button type="button" class="chapter-rail__item" data-target="chapter-sanctuary" aria-label="Chapter 02: Sanctuary">
-      <span class="chapter-rail__label">02 · Sanctuary</span>
-      <span class="chapter-rail__dot"></span>
-    </button>
-    <button type="button" class="chapter-rail__item" data-target="chapter-suites" aria-label="Chapter 03: Suites">
-      <span class="chapter-rail__label">03 · Suites</span>
-      <span class="chapter-rail__dot"></span>
-    </button>
-    <button type="button" class="chapter-rail__item" data-target="chapter-dining" aria-label="Chapter 04: OTB Dining">
-      <span class="chapter-rail__label">04 · OTB Dining</span>
-      <span class="chapter-rail__dot"></span>
-    </button>
-    <button type="button" class="chapter-rail__item" data-target="chapter-circle" aria-label="Chapter 05: The Circle">
-      <span class="chapter-rail__label">05 · The Circle</span>
-      <span class="chapter-rail__dot"></span>
-    </button>
-    <button type="button" class="chapter-rail__item" data-target="chapter-reserve" aria-label="Chapter 06: Reserve">
-      <span class="chapter-rail__label">06 · Reserve</span>
-      <span class="chapter-rail__dot"></span>
-    </button>
-  </aside>
-
-  <!-- Subtle Bottom-Left Camera HUD -->
-  <div class="scene-hud" aria-hidden="true">
-    <span id="hud-coords">28.6328° N · 77.2197° E</span>
-    <span class="scene-hud__sep"></span>
-    <span class="scene-hud__chapter" id="hud-chapter">01 / Arrival</span>
-  </div>
-
-  <!-- Main Scroll Journey -->
-  <main class="scroll-experience">
-    <!-- CHAPTER 01: ARRIVAL -->
-    <section class="chapter chapter--arrival" id="chapter-arrival" data-chapter-index="0" data-chapter-name="01 / Arrival">
-      <div class="chapter__container">
-        <div class="hero">
-          <div class="hero__kicker reveal">B-49 · Inner Circle · Connaught Place · Est. 2005</div>
-          <h1 class="hero__title reveal reveal--delay-1">
-            The Corus
-            <span class="hero__title-sub">New Delhi’s Quiet Address Inside the Circle</span>
-          </h1>
-          <div class="hero__divider reveal reveal--delay-2"></div>
-          <p class="hero__desc reveal reveal--delay-2">
-            Behind the sweeping white Georgian colonnades of Rajiv Chowk lies an intimate boutique retreat—crafted for travellers seeking warmth, poise, and the entire capital at their doorstep.
-          </p>
-          <div class="hero__actions reveal reveal--delay-3">
-            <button type="button" class="btn btn--brass" id="hero-book-btn" data-open-booking="Club Room">
-              Book Your Stay
-            </button>
-            <a href="#chapter-sanctuary" class="btn btn--ghost" id="hero-explore-btn">
-              Begin the Journey
-            </a>
+  <main>
+    <!-- ======================================================================
+         SECTION 01: SCROLL-OPENING 3D WALNUT HOTEL DOORS
+         ====================================================================== -->
+    <section class="door-hero-track" id="entrance" aria-label="Hotel Entrance">
+      <div class="door-hero-sticky">
+        <!-- Sunlit Lobby Revealed Behind the Doors -->
+        <div class="lobby-reveal">
+          <img
+            src="./assets/lobby-atrium.jpg"
+            alt="Sunlit limestone lobby atrium of The Corus Hotel with brushed brass reception desk and orchids"
+            class="lobby-reveal__img"
+            id="lobby-reveal-img"
+          />
+          <div class="lobby-reveal__scrim"></div>
+          <div class="lobby-reveal__content" id="lobby-reveal-content">
+            <div class="lobby-reveal__kicker">Welcome Inside · B-49 Inner Circle</div>
+            <h2 class="lobby-reveal__title">
+              Warm Indian hospitality in <em>Middle Connaught Place</em>
+            </h2>
+            <p class="lobby-reveal__text">
+              Directly opposite Rajiv Chowk Metro Gate No. 1, our limestone reception and dark walnut doors open onto a serene, well-located stay moments from Delhi’s heritage boulevards and bustling shopping arcades.
+            </p>
+            <div class="lobby-reveal__actions">
+              <button type="button" class="btn btn--primary" data-open-booking="Deluxe Room">
+                Reserve Your Room
+              </button>
+              <a href="#neighbourhood" class="btn btn--outline">Explore Nearby Places</a>
+            </div>
           </div>
         </div>
-      </div>
 
-      <a href="#chapter-sanctuary" class="scroll-cue" aria-label="Scroll down to explore">
-        <span>Scroll to enter</span>
-        <span class="scroll-cue__line"></span>
-      </a>
+        <!-- 3D Paneled Double Walnut Hotel Doors -->
+        <div class="doorway-stage">
+          <div class="doorway-surround" id="doorway-surround">
+            <div class="transom-bar">
+              <div class="transom-plaque">
+                <div class="transom-plaque__number">B · 49</div>
+                <div class="transom-plaque__sub">Inner Circle · Est. 2005</div>
+              </div>
+            </div>
+
+            <div class="doors-aperture">
+              <div class="door-leaf door-leaf--left" id="door-left">
+                <div class="door-panel door-panel--top">
+                  <div class="door-glass"></div>
+                </div>
+                <div class="door-panel door-panel--bottom"></div>
+                <div class="door-handle" aria-hidden="true"></div>
+                <div class="door-kickplate" aria-hidden="true"></div>
+              </div>
+
+              <div class="door-leaf door-leaf--right" id="door-right">
+                <div class="door-panel door-panel--top">
+                  <div class="door-glass"></div>
+                </div>
+                <div class="door-panel door-panel--bottom"></div>
+                <div class="door-handle" aria-hidden="true"></div>
+                <div class="door-kickplate" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Embossed Hotel Door Nameplate Headline (fades as doors swing open) -->
+        <div class="door-title-overlay" id="door-title-overlay">
+          <div class="door-title-overlay__plate">
+            <div class="door-title-overlay__kicker">Connaught Place · New Delhi · 110001</div>
+            <h1 class="door-title-overlay__h1">The Corus</h1>
+            <div class="door-title-overlay__sub">A Quiet Boutique Hotel in the Heart of the Circle</div>
+            <div class="door-title-overlay__rule"></div>
+            <p class="door-title-overlay__desc">
+              Scroll to open our walnut doors into B-49 Inner Circle — steps from Central Park, Rajiv Chowk Metro, and the finest landmarks of Old &amp; New Delhi.
+            </p>
+          </div>
+        </div>
+
+        <a href="#heritage" class="door-scroll-hint" id="door-scroll-hint">
+          ↓ Scroll to open the doors
+        </a>
+      </div>
     </section>
 
-    <!-- CHAPTER 02: SANCTUARY / HERITAGE -->
-    <section class="chapter chapter--sanctuary" id="chapter-sanctuary" data-chapter-index="1" data-chapter-name="02 / Sanctuary">
-      <div class="chapter__container">
+    <!-- Heritage Ribbon -->
+    <div class="hero-meta-strip">
+      <span>B-49, Inner Circle, Connaught Place</span>
+      <span>1 Min Walk · Rajiv Chowk Metro Gate 1</span>
+      <span>24-Hour Front Desk &amp; Concierge</span>
+      <span>OTB Café &amp; Bar On-Site</span>
+    </div>
+
+    <!-- ======================================================================
+         SECTION 02: THE HOTEL & HERITAGE
+         ====================================================================== -->
+    <section class="section section--paper" id="heritage">
+      <div class="container">
         <div class="split-grid">
-          <div class="sanctuary__copy glass-panel reveal">
-            <div class="chapter__eyebrow">02 · The Sanctuary</div>
-            <h2 class="chapter__title">
-              Where Lutyens <em>calm</em><br />meets Delhi’s pulse
+          <div class="reveal">
+            <div class="eyebrow">01 · Our House</div>
+            <h2 class="section-title">
+              Timeless warmth behind the <em>white colonnades</em>
             </h2>
-            <p class="chapter__lead">
-              Conceived by Mr. Ankur Sachdeva and established on January 15, 2005 under Runwell India Pvt. Ltd., The Corus Hotel was shaped around a simple promise: authentic Indian hospitality directly inside the capital’s premier shopping, cultural, and business hub.
+            <p class="section-lead">
+              Conceived by Mr. Ankur Sachdeva and established on January 15, 2005 by Runwell India Pvt. Ltd., The Corus Hotel was built to welcome business travellers, families, and explorers with attentive Indian hospitality at Delhi’s most connected address.
             </p>
-            <p class="chapter__lead" style="margin-top: 1.15rem;">
-              Step through the arched portico opposite Rajiv Chowk Metro Gate No. 1 and the bustle softens into warm walnut millwork, attentive service, and peaceful rest tailored for both business guests and discerning explorers.
+            <p class="section-lead" style="margin-top: 1rem;">
+              Positioned right inside Connaught Place’s Inner Circle — overlooking the vibrant ring connecting Middle Circle dining spots, Palika Bazaar, and Central Park — we offer peaceful, well-kept rooms just inside our wooden entrance doors.
             </p>
 
-            <div class="sanctuary__stats">
+            <div class="heritage-stats">
               <div>
                 <div class="stat__value">2005</div>
                 <div class="stat__label">Established</div>
@@ -199,312 +191,502 @@
                 <div class="stat__label">Inner Circle</div>
               </div>
               <div>
-                <div class="stat__value">1 min</div>
-                <div class="stat__label">To Rajiv Chowk</div>
+                <div class="stat__value">130 m</div>
+                <div class="stat__label">Rajiv Chowk Metro</div>
               </div>
             </div>
           </div>
 
-          <figure class="editorial-frame reveal reveal--delay-2" data-tilt>
-            <div class="editorial-frame__media">
+          <figure class="arch-photo-frame reveal reveal--delay">
+            <div class="arch-photo-frame__media">
               <img
-                src="./assets/lobby-atrium.jpg"
-                alt="The Corus Hotel reception atrium blending Lutyens limestone arches, warm brushed brass desk, and dark walnut paneling"
+                src="./assets/hero-colonnade.jpg"
+                alt="White Georgian-style arched colonnades of Connaught Place New Delhi framing the hotel portico"
               />
             </div>
-            <figcaption class="editorial-frame__caption">
-              <span>Lobby &amp; Welcome Atrium</span>
-              <span>Inner Circle · 24h Front Desk</span>
+            <figcaption class="arch-photo-frame__caption">
+              <span>Connaught Place Arched Colonnade</span>
+              <span>New Delhi · 110001</span>
             </figcaption>
           </figure>
+        </div>
+
+        <div class="amenities-row reveal">
+          <div class="amenity-pillar">
+            <div class="amenity-pillar__num">i.</div>
+            <div class="amenity-pillar__title">Central Arrival</div>
+            <div class="amenity-pillar__desc">Directly opposite Rajiv Chowk Metro Gate 1 with quick access to railway stations and IGI Airport.</div>
+          </div>
+          <div class="amenity-pillar">
+            <div class="amenity-pillar__num">ii.</div>
+            <div class="amenity-pillar__title">24-Hour Front Desk</div>
+            <div class="amenity-pillar__desc">Round-the-clock reception, travel desk assistance, currency exchange, and laundry services.</div>
+          </div>
+          <div class="amenity-pillar">
+            <div class="amenity-pillar__num">iii.</div>
+            <div class="amenity-pillar__title">Business Ready</div>
+            <div class="amenity-pillar__desc">Complimentary high-speed Wi-Fi, writing desks, power backup, and conference facilities.</div>
+          </div>
+          <div class="amenity-pillar">
+            <div class="amenity-pillar__num">iv.</div>
+            <div class="amenity-pillar__title">On-Site Dining</div>
+            <div class="amenity-pillar__desc">Start with the morning buffet or unwind evenings at OTB — Café Out of The Box.</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- CHAPTER 03: SUITES & ROOMS -->
-    <section class="chapter chapter--suites" id="chapter-suites" data-chapter-index="2" data-chapter-name="03 / Suites">
-      <div class="chapter__container">
-        <div class="suites__header">
-          <div class="reveal">
-            <div class="chapter__eyebrow">03 · Accommodations</div>
-            <h2 class="chapter__title" style="margin-bottom: 0;">
-              Four rooms of <em>quiet</em> restraint
+    <!-- ======================================================================
+         SECTION 03: ROOMS & SUITES (NUMBERED HOTEL DOORS)
+         ====================================================================== -->
+    <section class="section section--linen" id="rooms">
+      <div class="container">
+        <div class="suites-head reveal">
+          <div>
+            <div class="eyebrow">02 · Rooms &amp; Suites</div>
+            <h2 class="section-title" style="margin-bottom: 0;">
+              Choose your <em>door</em> for the night
             </h2>
           </div>
-
-          <div class="suites__tabs reveal reveal--delay-1" role="tablist" aria-label="Room categories">
-            <button type="button" class="suite-tab is-active" role="tab" aria-selected="true" data-suite="elite" id="tab-elite">Elite</button>
-            <button type="button" class="suite-tab" role="tab" aria-selected="false" data-suite="deluxe" id="tab-deluxe">Deluxe</button>
-            <button type="button" class="suite-tab" role="tab" aria-selected="false" data-suite="premium" id="tab-premium">Premium</button>
-            <button type="button" class="suite-tab" role="tab" aria-selected="false" data-suite="club" id="tab-club">Club</button>
-          </div>
+          <p class="section-lead" style="max-width: 40ch;">
+            Select any room category below to step inside and compare published tariffs, dimensions, and inclusions.
+          </p>
         </div>
 
-        <div class="suite-stage reveal reveal--delay-1">
-          <div class="suite-visual" id="suite-visual" data-tilt>
+        <div class="suite-doors-grid reveal">
+          <button type="button" class="door-card-tab is-active" data-suite="elite" id="tab-elite">
+            <span class="door-card-tab__plaque">Door 101</span>
+            <div class="door-card-tab__name">Elite Room</div>
+            <div class="door-card-tab__price">₹3,986 / night</div>
+          </button>
+          <button type="button" class="door-card-tab" data-suite="deluxe" id="tab-deluxe">
+            <span class="door-card-tab__plaque">Door 204</span>
+            <div class="door-card-tab__name">Deluxe Room</div>
+            <div class="door-card-tab__price">₹4,311 · 20.81 sq. m.</div>
+          </button>
+          <button type="button" class="door-card-tab" data-suite="premium" id="tab-premium">
+            <span class="door-card-tab__plaque">Door 302</span>
+            <div class="door-card-tab__name">Premium Room</div>
+            <div class="door-card-tab__price">₹4,311 / night</div>
+          </button>
+          <button type="button" class="door-card-tab" data-suite="club" id="tab-club">
+            <span class="door-card-tab__plaque">Door 408</span>
+            <div class="door-card-tab__name">Club Room</div>
+            <div class="door-card-tab__price">₹5,936 / night</div>
+          </button>
+        </div>
+
+        <div class="suite-showcase reveal reveal--delay">
+          <div class="suite-showcase__media">
+            <div class="suite-door-tag" id="suite-door-tag">Door 101 · Signature Essential</div>
             <img src="./assets/room-elite.jpg" alt="Elite Room interior at The Corus Hotel" class="is-active" data-suite-img="elite" />
             <img src="./assets/room-deluxe.jpg" alt="Deluxe Double Room interior at The Corus Hotel" data-suite-img="deluxe" />
-            <img src="./assets/room-premium.jpg" alt="Premium Room lounge corner at The Corus Hotel" data-suite-img="premium" />
+            <img src="./assets/room-premium.jpg" alt="Premium Room lounge interior at The Corus Hotel" data-suite-img="premium" />
             <img src="./assets/room-club.jpg" alt="Club Room signature suite at The Corus Hotel" data-suite-img="club" />
-            <div class="suite-visual__scrim"></div>
-            <div class="suite-visual__meta">
-              <span class="suite-visual__tag" id="suite-tag">01 / Signature Essential</span>
-              <span class="suite-visual__size" id="suite-size">Complimentary Wi-Fi · Work Desk</span>
-            </div>
           </div>
 
-          <div class="suite-info glass-panel">
+          <div class="suite-showcase__body">
             <div>
-              <div class="suite-info__rate-row">
-                <span class="suite-info__price" id="suite-price">₹3,986</span>
-                <span class="suite-info__per">/ night · published rate</span>
+              <div class="suite-showcase__price-row">
+                <span class="suite-showcase__price" id="suite-price">₹3,986</span>
+                <span class="suite-showcase__per">/ night · published rate</span>
               </div>
-              <h3 class="suite-info__name" id="suite-name">Elite Room</h3>
-              <p class="suite-info__desc" id="suite-desc">
-                Calm, warmly proportioned accommodation designed for restful stays in central Delhi. Outfitted with air conditioning, dark wood accents, LCD satellite TV, a dedicated work desk, and an attached bathroom with hot and cold shower.
+              <h3 class="suite-showcase__title" id="suite-name">Elite Room</h3>
+              <p class="suite-showcase__desc" id="suite-desc">
+                Calm, warmly proportioned accommodation designed for restful stays in central Delhi. Outfitted with air conditioning, dark wood furnishings, LCD satellite TV, study desk, and an attached bathroom with hot and cold shower.
               </p>
 
-              <ul class="suite-amenities" id="suite-amenities">
+              <ul class="suite-features" id="suite-features">
                 <li>Welcome Drink on Arrival</li>
-                <li>Complimentary High-Speed Wi-Fi</li>
+                <li>Complimentary Wi-Fi</li>
                 <li>Tea &amp; Coffee Maker</li>
                 <li>Electronic Safe</li>
-                <li>Study / Work Table</li>
+                <li>Work / Study Table</li>
                 <li>Two Mineral Water Bottles</li>
               </ul>
             </div>
 
-            <button type="button" class="btn btn--brass btn--wide" id="suite-reserve-btn" data-open-booking="Elite Room">
-              Reserve Elite Room
+            <button type="button" class="btn btn--primary btn--wide" id="suite-book-btn" data-open-booking="Elite Room">
+              Book Elite Room
             </button>
           </div>
-        </div>
-
-        <div class="suites-strip reveal reveal--delay-2">
-          <button type="button" class="strip-card is-active" data-suite="elite" id="strip-elite">
-            <div class="strip-card__index">01</div>
-            <div class="strip-card__name">Elite Room</div>
-            <div class="strip-card__price">INR 3,986 / night</div>
-          </button>
-          <button type="button" class="strip-card" data-suite="deluxe" id="strip-deluxe">
-            <div class="strip-card__index">02</div>
-            <div class="strip-card__name">Deluxe Room</div>
-            <div class="strip-card__price">INR 4,311 · 20.81 sq. m.</div>
-          </button>
-          <button type="button" class="strip-card" data-suite="premium" id="strip-premium">
-            <div class="strip-card__index">03</div>
-            <div class="strip-card__name">Premium Room</div>
-            <div class="strip-card__price">INR 4,311 / night</div>
-          </button>
-          <button type="button" class="strip-card" data-suite="club" id="strip-club">
-            <div class="strip-card__index">04</div>
-            <div class="strip-card__name">Club Room</div>
-            <div class="strip-card__price">INR 5,936 / night</div>
-          </button>
         </div>
       </div>
     </section>
 
-    <!-- CHAPTER 04: OTB — OUT OF THE BOX DINING & BAR -->
-    <section class="chapter chapter--dining" id="chapter-dining" data-chapter-index="3" data-chapter-name="04 / OTB Dining">
-      <div class="chapter__container">
-        <div class="dining-layout">
-          <figure class="editorial-frame reveal" data-tilt>
-            <div class="editorial-frame__media">
+    <!-- ======================================================================
+         SECTION 04: OTB (OUT OF THE BOX) DINING & CAFÉ
+         ====================================================================== -->
+    <section class="section section--paper" id="dining">
+      <div class="container">
+        <div class="split-grid">
+          <figure class="arch-photo-frame reveal">
+            <div class="arch-photo-frame__media arch-photo-frame__media--wide">
               <img
                 src="./assets/otb-dining.jpg"
-                alt="OTB Out of The Box Café and Bar interior with glowing amber blown-glass pendants, dark leather banquettes, and brass shelves"
+                alt="OTB Café Out of The Box arched colonnade dining interior with warm pendant lighting and leather seating"
               />
             </div>
-            <figcaption class="editorial-frame__caption">
+            <figcaption class="arch-photo-frame__caption">
               <span>OTB · Out of The Box Café &amp; Bar</span>
               <span>Connaught Place</span>
             </figcaption>
           </figure>
 
-          <div class="dining__panel glass-panel reveal reveal--delay-2">
-            <div class="chapter__eyebrow">04 · Dining &amp; Bar</div>
-            <h2 class="chapter__title">
-              Warm amber lights &amp; <em>unhurried</em> evenings
+          <div class="reveal reveal--delay">
+            <div class="eyebrow">03 · Dining &amp; Refreshments</div>
+            <h2 class="section-title">
+              Warm tables at <em>OTB</em> Café &amp; Bar
             </h2>
-            <p class="chapter__lead">
-              Home to OTB — Café Out of The Box. From aromatic morning buffets to late-evening Italian and Chinese plates paired with soft music and hazy brass lantern light, every spice and herb is chosen for authentic character.
+            <p class="section-lead">
+              Step just off the lobby into OTB — Café Out of The Box. Crafted with carefully selected herbs and spices, the kitchen serves hearty morning breakfasts alongside classic Indian, Chinese, and Italian fare in a cozy Connaught Place setting.
             </p>
 
-            <div class="dining__hours">
-              <div class="hour-row">
-                <span class="hour-row__label">Morning Buffet</span>
-                <span class="hour-row__time">7:30 AM – 10:00 AM</span>
+            <div class="dining-hours">
+              <div class="hour-item">
+                <span class="hour-item__label">Morning Buffet</span>
+                <span class="hour-item__time">7:30 AM – 10:00 AM</span>
               </div>
-              <div class="hour-row">
-                <span class="hour-row__label">Happy Hours &amp; Bar</span>
-                <span class="hour-row__time">11:00 AM – Midnight · Daily</span>
+              <div class="hour-item">
+                <span class="hour-item__label">Happy Hours &amp; All-Day Dining</span>
+                <span class="hour-item__time">11:00 AM – Midnight · Daily</span>
               </div>
-              <div class="hour-row">
-                <span class="hour-row__label">In-Room Dining</span>
-                <span class="hour-row__time">Available to Guests</span>
+              <div class="hour-item">
+                <span class="hour-item__label">Room Service</span>
+                <span class="hour-item__time">Available for In-House Guests</span>
               </div>
             </div>
 
-            <div class="dining__cuisines">Italian · Chinese · Indian · Craft Beverages</div>
+            <div class="cuisine-note">Indian · Italian · Chinese · Beverages</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CHAPTER 05: THE CIRCLE (3D CONNAUGHT PLACE MODEL) -->
-    <section class="chapter chapter--circle" id="chapter-circle" data-chapter-index="4" data-chapter-name="05 / The Circle">
-      <div class="chapter__container">
-        <div class="circle-layout">
-          <div class="circle__panel glass-panel reveal">
-            <div class="chapter__eyebrow">05 · Connaught Place</div>
-            <h2 class="chapter__title">
-              Every road radiates from <em>here</em>
+    <!-- ======================================================================
+         SECTION 05: MIDDLE CONNAUGHT PLACE & PLACES TO VISIT NEARBY
+         ====================================================================== -->
+    <section class="section section--linen" id="neighbourhood">
+      <div class="container">
+        <div class="cp-intro-grid">
+          <div class="reveal">
+            <div class="eyebrow">04 · Middle Connaught Place</div>
+            <h2 class="section-title">
+              Right at the <em>green heart</em> of New Delhi
             </h2>
-            <p class="chapter__lead">
-              Positioned at B-49 along the Inner Circle directly opposite Rajiv Chowk Metro Gate No. 1, The Corus places historic Delhi, central commerce, and major transit lines within effortless reach.
+            <p class="section-lead">
+              Connaught Place was laid out in concentric white-colonnaded rings encircling Central Park. Nestled at <strong>B-49, Inner Circle</strong> — with immediate passage into <strong>Middle Circle’s</strong> cafés, bookshops, heritage theatres, and boutiques — The Corus puts virtually every iconic Delhi neighbourhood within a short walk or metro ride.
             </p>
-
-            <div class="landmark-list" role="list" aria-label="Nearby landmarks">
-              <button type="button" class="landmark-item is-active" data-landmark="0" id="landmark-metro">
-                <span class="landmark-item__name">Rajiv Chowk Metro (Gate 1)</span>
-                <span class="landmark-item__dist">130 m · 1 min</span>
-              </button>
-              <button type="button" class="landmark-item" data-landmark="1" id="landmark-bangla">
-                <span class="landmark-item__name">Gurdwara Bangla Sahib</span>
-                <span class="landmark-item__dist">1.5 km</span>
-              </button>
-              <button type="button" class="landmark-item" data-landmark="2" id="landmark-station">
-                <span class="landmark-item__name">New Delhi Railway Station</span>
-                <span class="landmark-item__dist">2.1 km</span>
-              </button>
-              <button type="button" class="landmark-item" data-landmark="3" id="landmark-indiagate">
-                <span class="landmark-item__name">India Gate</span>
-                <span class="landmark-item__dist">2.6 km</span>
-              </button>
-              <button type="button" class="landmark-item" data-landmark="4" id="landmark-redfort">
-                <span class="landmark-item__name">Red Fort &amp; Chandni Chowk</span>
-                <span class="landmark-item__dist">3.3 km</span>
-              </button>
-              <button type="button" class="landmark-item" data-landmark="5" id="landmark-airport">
-                <span class="landmark-item__name">IGI Airport (Terminal 3)</span>
-                <span class="landmark-item__dist">18 km</span>
-              </button>
-            </div>
+            <p class="section-lead" style="margin-top: 1rem;">
+              Walk out the door to catch the Yellow or Blue line at <strong>Rajiv Chowk Metro (Gate 1)</strong>, stroll across to Palika Bazaar and Central Park lawns, or set out toward Janpath, India Gate, and Chandni Chowk.
+            </p>
           </div>
 
-          <div class="circle__viewport-caption reveal reveal--delay-2">
-            <div class="circle__pin-readout">
-              <div class="circle__pin-kicker" id="pin-kicker">Origin · B-49 Inner Circle</div>
-              <div class="circle__pin-title" id="pin-title">Rajiv Chowk Metro (Gate 1)</div>
-              <div class="circle__pin-detail" id="pin-detail">130 m walk — direct interchange to Delhi’s Yellow &amp; Blue lines.</div>
+          <!-- Refined Architectural Heritage Ring Map of Connaught Place -->
+          <div class="cp-map-card reveal reveal--delay">
+            <svg class="cp-map-svg" viewBox="0 0 460 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Architectural map of Connaught Place concentric rings showing The Corus Hotel at B-49 Inner Circle">
+              <!-- Outer Cream Background -->
+              <rect width="460" height="400" fill="#f7f3ec" />
+              <!-- Subtle compass crosshairs -->
+              <line x1="230" y1="18" x2="230" y2="382" stroke="#d5c6b0" stroke-width="1" stroke-dasharray="3 4" />
+              <line x1="30" y1="200" x2="430" y2="200" stroke="#d5c6b0" stroke-width="1" stroke-dasharray="3 4" />
+
+              <!-- 8 Radial Roads (Janpath, Sansad Marg, Barakhamba Rd, etc.) -->
+              <g stroke="#ded1bd" stroke-width="9" stroke-linecap="round">
+                <line x1="230" y1="200" x2="230" y2="26" />
+                <line x1="230" y1="200" x2="230" y2="374" />
+                <line x1="230" y1="200" x2="54" y2="200" />
+                <line x1="230" y1="200" x2="406" y2="200" />
+                <line x1="230" y1="200" x2="106" y2="76" />
+                <line x1="230" y1="200" x2="354" y2="76" />
+                <line x1="230" y1="200" x2="106" y2="324" />
+                <line x1="230" y1="200" x2="354" y2="324" />
+              </g>
+
+              <!-- Outer Circle Ring -->
+              <circle cx="230" cy="200" r="142" fill="none" stroke="#c8b498" stroke-width="22" />
+              <circle cx="230" cy="200" r="142" fill="none" stroke="#fcfaf6" stroke-width="16" stroke-dasharray="58 14" />
+
+              <!-- Middle Circle Ring (Highlighted) -->
+              <circle cx="230" cy="200" r="102" fill="none" stroke="#b8986b" stroke-width="14" stroke-opacity="0.4" />
+              <circle cx="230" cy="200" r="102" fill="none" stroke="#8c6b3c" stroke-width="1.2" stroke-dasharray="4 4" />
+
+              <!-- Inner Circle Ring -->
+              <circle cx="230" cy="200" r="68" fill="#f7f3ec" stroke="#d5c6b0" stroke-width="18" />
+              <circle cx="230" cy="200" r="68" fill="none" stroke="#2c1e16" stroke-width="1" stroke-opacity="0.25" />
+
+              <!-- Central Park Emerald Lawn -->
+              <circle cx="230" cy="200" r="46" fill="#d9e2d4" stroke="#8ca086" stroke-width="1.5" />
+              <circle cx="230" cy="200" r="12" fill="#c3d0bc" />
+              <text x="230" y="198" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="8" font-weight="600" letter-spacing="1.2" fill="#3a4736">CENTRAL</text>
+              <text x="230" y="208" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="8" font-weight="600" letter-spacing="1.2" fill="#3a4736">PARK</text>
+
+              <!-- Ring Labels -->
+              <text x="230" y="106" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="7.5" font-weight="600" letter-spacing="1.6" fill="#786a5d">MIDDLE CIRCLE</text>
+              <text x="230" y="48" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="7.5" font-weight="600" letter-spacing="1.6" fill="#786a5d">TO NEW DELHI STN · RED FORT</text>
+              <text x="230" y="362" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="7.5" font-weight="600" letter-spacing="1.6" fill="#786a5d">JANPATH · TO INDIA GATE</text>
+              <text x="58" y="194" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="7" font-weight="600" letter-spacing="1" fill="#786a5d">BANGLA</text>
+              <text x="58" y="204" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="7" font-weight="600" letter-spacing="1" fill="#786a5d">SAHIB</text>
+              <text x="403" y="194" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="7" font-weight="600" letter-spacing="1" fill="#786a5d">BARAKHAMBA</text>
+              <text x="403" y="204" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="7" font-weight="600" letter-spacing="1" fill="#786a5d">ROAD</text>
+
+              <!-- B-49 The Corus Hotel Pin (Inner Circle B-Block) -->
+              <circle cx="176" cy="242" r="15" fill="#8c6b3c" fill-opacity="0.18" />
+              <circle cx="176" cy="242" r="7" fill="#2c1e16" stroke="#fcfaf6" stroke-width="2" />
+              <rect x="86" y="256" width="118" height="30" rx="2" fill="#2c1e16" />
+              <text x="145" y="270" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#fcfaf6">THE CORUS · B-49</text>
+              <text x="145" y="280" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="6.5" letter-spacing="1" fill="#d9be8b">OPP. METRO GATE 1</text>
+
+              <!-- Metro Icon Marker -->
+              <circle cx="195" cy="222" r="5" fill="#4a5946" stroke="#fcfaf6" stroke-width="1.5" />
+            </svg>
+            <div class="cp-map-caption">
+              <span><strong>Schematic Map:</strong> Connaught Place Concentric Rings</span>
+              <span>Block B · Inner &amp; Middle Circle</span>
             </div>
           </div>
+        </div>
+
+        <!-- Curated Places to Visit Nearby -->
+        <div class="places-header reveal">
+          <div>
+            <div class="eyebrow">Nearby Guide</div>
+            <h3 class="section-title" style="font-size: clamp(1.9rem, 3.2vw, 2.75rem); margin-bottom: 0;">
+              Places to visit <em>near the hotel</em>
+            </h3>
+          </div>
+
+          <div class="places-filter" role="group" aria-label="Filter nearby places">
+            <button type="button" class="filter-btn is-active" data-filter="all">All Places</button>
+            <button type="button" class="filter-btn" data-filter="walk">Walking</button>
+            <button type="button" class="filter-btn" data-filter="heritage">Heritage</button>
+            <button type="button" class="filter-btn" data-filter="transit">Transit</button>
+          </div>
+        </div>
+
+        <div class="places-grid reveal">
+          <article class="place-card" data-category="walk transit">
+            <div>
+              <div class="place-card__top">
+                <span class="place-card__cat">Metro · Walking</span>
+                <span class="place-card__dist">130 m</span>
+              </div>
+              <h4 class="place-card__name">Rajiv Chowk Metro (Gate 1)</h4>
+              <p class="place-card__desc">Delhi’s central interchange linking the Yellow &amp; Blue lines across Central, South, and Old Delhi.</p>
+            </div>
+            <div class="place-card__time">~ 1 minute walk from hotel door</div>
+          </article>
+
+          <article class="place-card" data-category="walk">
+            <div>
+              <div class="place-card__top">
+                <span class="place-card__cat">Middle CP · Walk</span>
+                <span class="place-card__dist">200 m</span>
+              </div>
+              <h4 class="place-card__name">Central Park &amp; Palika Bazaar</h4>
+              <p class="place-card__desc">Lush landscaped lawns crowned by the Indian national flag, encircled by Middle Circle cafés and underground shopping.</p>
+            </div>
+            <div class="place-card__time">~ 2 minute walk</div>
+          </article>
+
+          <article class="place-card" data-category="walk heritage">
+            <div>
+              <div class="place-card__top">
+                <span class="place-card__cat">Heritage · Walk</span>
+                <span class="place-card__dist">1.1 km</span>
+              </div>
+              <h4 class="place-card__name">Jantar Mantar</h4>
+              <p class="place-card__desc">Historic 18th-century terracotta astronomical observatory built by Maharaja Jai Singh II along Sansad Marg.</p>
+            </div>
+            <div class="place-card__time">~ 12 min walk / 4 min drive</div>
+          </article>
+
+          <article class="place-card" data-category="heritage">
+            <div>
+              <div class="place-card__top">
+                <span class="place-card__cat">Heritage</span>
+                <span class="place-card__dist">1.5 km</span>
+              </div>
+              <h4 class="place-card__name">Gurdwara Bangla Sahib</h4>
+              <p class="place-card__desc">Iconic white-marble Sikh shrine with golden domes, calm reflective sarovar pool, and revered community langar.</p>
+            </div>
+            <div class="place-card__time">~ 6 minute drive</div>
+          </article>
+
+          <article class="place-card" data-category="transit">
+            <div>
+              <div class="place-card__top">
+                <span class="place-card__cat">Transit</span>
+                <span class="place-card__dist">2.1 km</span>
+              </div>
+              <h4 class="place-card__name">New Delhi Railway Station</h4>
+              <p class="place-card__desc">Direct rail hub and connection point to the fast Airport Express Metro line toward Terminal 3.</p>
+            </div>
+            <div class="place-card__time">~ 8 minute drive</div>
+          </article>
+
+          <article class="place-card" data-category="heritage">
+            <div>
+              <div class="place-card__top">
+                <span class="place-card__cat">Heritage</span>
+                <span class="place-card__dist">2.6 km</span>
+              </div>
+              <h4 class="place-card__name">India Gate &amp; Kartavya Path</h4>
+              <p class="place-card__desc">Grand sandstone war memorial and manicured ceremonial avenue ideal for early morning or sunset walks.</p>
+            </div>
+            <div class="place-card__time">~ 10 minute drive</div>
+          </article>
+
+          <article class="place-card" data-category="heritage">
+            <div>
+              <div class="place-card__top">
+                <span class="place-card__cat">Old Delhi</span>
+                <span class="place-card__dist">3.3 km</span>
+              </div>
+              <h4 class="place-card__name">Red Fort &amp; Chandni Chowk</h4>
+              <p class="place-card__desc">UNESCO Mughal sandstone citadel alongside Old Delhi’s bustling spice markets, parathas, and Mughlai kitchens.</p>
+            </div>
+            <div class="place-card__time">~ 15 minute drive or Yellow Line</div>
+          </article>
+
+          <article class="place-card" data-category="heritage">
+            <div>
+              <div class="place-card__top">
+                <span class="place-card__cat">UNESCO</span>
+                <span class="place-card__dist">6.2 km</span>
+              </div>
+              <h4 class="place-card__name">Humayun’s Tomb</h4>
+              <p class="place-card__desc">Magnificent charbagh garden mausoleum inspiring later Mughal architecture across northern India.</p>
+            </div>
+            <div class="place-card__time">~ 20 minute drive</div>
+          </article>
+
+          <article class="place-card" data-category="transit">
+            <div>
+              <div class="place-card__top">
+                <span class="place-card__cat">Airport</span>
+                <span class="place-card__dist">18 km</span>
+              </div>
+              <h4 class="place-card__name">IGI Airport (Terminal 3)</h4>
+              <p class="place-card__desc">Smooth road transfer or quick Airport Express ride from nearby New Delhi station.</p>
+            </div>
+            <div class="place-card__time">~ 35 minute drive</div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- CHAPTER 06: RESERVE & CONTACT -->
-    <section class="chapter chapter--reserve" id="chapter-reserve" data-chapter-index="5" data-chapter-name="06 / Reserve">
-      <div class="reserve-card glass-panel reveal">
-        <div class="chapter__eyebrow">06 · Reservations &amp; Contact</div>
-        <h2 class="reserve-card__title">
-          Begin your stay in <em>New Delhi</em>
-        </h2>
-        <p class="reserve-card__sub">
-          Reserve your room directly for our central Connaught Place address. Check-in from 2:00 PM · Check-out at 11:00 AM. Business centre, travel desk, and 24-hour assistance always at hand.
-        </p>
-
-        <div class="hero__actions" style="margin-top: 0;">
-          <button type="button" class="btn btn--brass" id="footer-reserve-btn" data-open-booking="Deluxe Room">
-            Reserve Direct
-          </button>
-          <a href="tel:+919818310055" class="btn btn--ghost" id="footer-call-btn">
-            Call +91 98183 10055
-          </a>
+    <!-- ======================================================================
+         SECTION 06: RESERVATION FOLIO & CONTACT
+         ====================================================================== -->
+    <section class="section section--ivory" id="reserve">
+      <div class="container">
+        <div class="colonnade-banner reveal">
+          <img
+            src="./assets/hero-colonnade.jpg"
+            alt="Evening colonnade view outside Connaught Place, New Delhi"
+            class="colonnade-banner__img"
+          />
         </div>
 
-        <div class="reserve-card__meta">
-          <div>
-            <div class="meta-block__label">Address</div>
-            <div class="meta-block__value">
-              B-49, Inner Circle<br />
-              Connaught Place, New Delhi – 110001<br />
-              Opp. Rajiv Chowk Metro Gate No. 1
-            </div>
+        <div class="folio-card reveal">
+          <div class="eyebrow">05 · Direct Reservations</div>
+          <h2 class="section-title">
+            Your room in Delhi is <em>waiting</em>
+          </h2>
+          <p class="section-lead" style="margin: 0 auto;">
+            Reserve directly with our Connaught Place front desk for seamless check-in, local sightseeing tips, and business travel support. Check-in from <strong>2:00 PM</strong> · Check-out at <strong>11:00 AM</strong>.
+          </p>
+
+          <div class="folio-card__actions">
+            <button type="button" class="btn btn--primary" id="footer-reserve-btn" data-open-booking="Deluxe Room">
+              Request Reservation
+            </button>
+            <a href="tel:+919818310055" class="btn btn--outline">Call +91 98183 10055</a>
           </div>
-          <div>
-            <div class="meta-block__label">Direct Reservations</div>
-            <div class="meta-block__value">
-              <a href="tel:01143652222">011-43652222</a> / <a href="tel:01143652225">011-43652225</a><br />
-              <a href="tel:+919818310055">+91 98183 10055</a><br />
-              <a href="mailto:info@hotelcorus.com">info@hotelcorus.com</a>
+
+          <div class="folio-meta">
+            <div>
+              <div class="folio-meta__label">Address</div>
+              <div class="folio-meta__value">
+                B-49, Inner Circle (Middle CP)<br />
+                Connaught Place, New Delhi – 110001<br />
+                Opp. Rajiv Chowk Metro Gate No. 1
+              </div>
             </div>
-          </div>
-          <div>
-            <div class="meta-block__label">Hospitality Hours</div>
-            <div class="meta-block__value">
-              Front Desk: Open 24 Hours<br />
-              Check-In: 2:00 PM · Check-Out: 11:00 AM<br />
-              Management: <a href="mailto:gm@hotelcorus.com">gm@hotelcorus.com</a>
+            <div>
+              <div class="folio-meta__label">Reservations Desk</div>
+              <div class="folio-meta__value">
+                <a href="tel:01143652222">011-43652222</a> / <a href="tel:01143652225">011-43652225</a><br />
+                <a href="tel:+919818310055">+91 98183 10055</a><br />
+                <a href="mailto:info@hotelcorus.com">info@hotelcorus.com</a>
+              </div>
+            </div>
+            <div>
+              <div class="folio-meta__label">Guest Hours</div>
+              <div class="folio-meta__value">
+                Reception: Open 24 Hours<br />
+                Check-In: 2:00 PM · Check-Out: 11:00 AM<br />
+                General Manager: <a href="mailto:gm@hotelcorus.com">gm@hotelcorus.com</a>
+              </div>
             </div>
           </div>
         </div>
       </div>
-
-      <footer class="site-footer">
-        <span>© The Corus Hotel · Connaught Place, New Delhi</span>
-        <span>Runwell India Pvt. Ltd. · Est. 2005</span>
-      </footer>
     </section>
   </main>
 
-  <!-- Reservation Slide-Over Drawer -->
+  <footer class="site-footer">
+    <span>© The Corus Hotel · Connaught Place, New Delhi</span>
+    <span>Runwell India Pvt. Ltd. · Est. 2005</span>
+  </footer>
+
+  <!-- Reservation Folio Slide-Over Drawer -->
   <div class="modal-backdrop" id="booking-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="drawer-heading">
-    <div class="booking-drawer">
+    <div class="drawer">
       <div class="drawer__header">
         <div>
-          <div class="drawer__kicker">Direct Inquiry · B-49 Inner Circle</div>
+          <div class="drawer__kicker">Direct Booking Inquiry · B-49 Inner Circle</div>
           <h2 class="drawer__title" id="drawer-heading">Reserve Your Stay</h2>
         </div>
-        <button type="button" class="drawer__close" id="booking-close-btn" aria-label="Close reservation drawer">&times;</button>
+        <button type="button" class="drawer__close" id="booking-close-btn" aria-label="Close drawer">&times;</button>
       </div>
 
       <div class="drawer__body">
         <form id="booking-form" novalidate>
-          <div class="form-field">
+          <div class="field">
             <label for="booking-room">Room Category</label>
             <select id="booking-room" name="room">
-              <option value="Elite Room" data-rate="3986">Elite Room — INR 3,986 / night</option>
-              <option value="Deluxe Room" data-rate="4311">Deluxe Room (20.81 sq. m.) — INR 4,311 / night</option>
-              <option value="Premium Room" data-rate="4311">Premium Room — INR 4,311 / night</option>
-              <option value="Club Room" data-rate="5936">Club Room — INR 5,936 / night</option>
+              <option value="Elite Room" data-rate="3986">Elite Room (Door 101) — INR 3,986 / night</option>
+              <option value="Deluxe Room" data-rate="4311">Deluxe Room (Door 204 · 20.81 sq. m.) — INR 4,311 / night</option>
+              <option value="Premium Room" data-rate="4311">Premium Room (Door 302) — INR 4,311 / night</option>
+              <option value="Club Room" data-rate="5936">Club Room (Door 408) — INR 5,936 / night</option>
             </select>
           </div>
 
           <div class="form-grid">
-            <div class="form-field">
+            <div class="field">
               <label for="booking-checkin">Check-in</label>
-              <input type="date" id="booking-checkin" name="checkin" required />
+              <input type="date" id="booking-checkin" required />
             </div>
-            <div class="form-field">
+            <div class="field">
               <label for="booking-checkout">Check-out</label>
-              <input type="date" id="booking-checkout" name="checkout" required />
+              <input type="date" id="booking-checkout" required />
             </div>
           </div>
 
           <div class="form-grid">
-            <div class="form-field">
+            <div class="field">
               <label for="booking-guests">Guests</label>
-              <select id="booking-guests" name="guests">
+              <select id="booking-guests">
                 <option value="1">1 Guest</option>
                 <option value="2" selected>2 Guests</option>
                 <option value="3">3 Guests</option>
               </select>
             </div>
-            <div class="form-field">
+            <div class="field">
               <label for="booking-rooms-count">Rooms</label>
-              <select id="booking-rooms-count" name="roomsCount">
+              <select id="booking-rooms-count">
                 <option value="1" selected>1 Room</option>
                 <option value="2">2 Rooms</option>
                 <option value="3">3 Rooms</option>
@@ -512,65 +694,63 @@
             </div>
           </div>
 
-          <div class="estimate-box">
-            <div class="estimate-box__row">
-              <span id="est-summary">Elite Room × 2 nights</span>
-              <span id="est-base">₹7,972</span>
+          <div class="tariff-box">
+            <div class="tariff-box__row">
+              <span id="est-summary">Deluxe Room × 2 nights</span>
+              <span id="est-base">₹8,622</span>
             </div>
-            <div class="estimate-box__row" style="font-size: 0.75rem; color: var(--taupe);">
-              <span>Taxes &amp; GST (finalized at confirmation)</span>
+            <div class="tariff-box__row" style="font-size: 0.76rem; color: var(--ink-muted);">
+              <span>Taxes &amp; GST (confirmed by front desk)</span>
               <span>Excluded</span>
             </div>
-            <div class="estimate-box__total">
-              <span class="estimate-box__total-label">Estimated Tariff</span>
-              <span class="estimate-box__total-value" id="est-total">₹7,972</span>
+            <div class="tariff-box__total">
+              <span class="tariff-box__total-label">Estimated Tariff</span>
+              <span class="tariff-box__total-val" id="est-total">₹8,622</span>
             </div>
           </div>
 
-          <div class="form-field">
+          <div class="field">
             <label for="booking-name">Full Name</label>
-            <input type="text" id="booking-name" name="guestName" placeholder="e.g., Aarav Mehta" required />
+            <input type="text" id="booking-name" placeholder="e.g., Priya Sharma" required />
           </div>
 
           <div class="form-grid">
-            <div class="form-field">
-              <label for="booking-email">Email Address</label>
-              <input type="email" id="booking-email" name="guestEmail" placeholder="you@example.com" required />
+            <div class="field">
+              <label for="booking-email">Email</label>
+              <input type="email" id="booking-email" placeholder="you@example.com" required />
             </div>
-            <div class="form-field">
+            <div class="field">
               <label for="booking-phone">Phone / WhatsApp</label>
-              <input type="tel" id="booking-phone" name="guestPhone" placeholder="+91 98XXX XXXXX" required />
+              <input type="tel" id="booking-phone" placeholder="+91 98XXX XXXXX" required />
             </div>
           </div>
 
-          <div class="form-field">
+          <div class="field">
             <label for="booking-notes">Special Requests (Optional)</label>
-            <textarea id="booking-notes" name="notes" placeholder="Airport pickup, early check-in, quiet floor..."></textarea>
+            <textarea id="booking-notes" placeholder="Early check-in, railway/airport pickup..."></textarea>
           </div>
 
           <div class="form-error" id="booking-error" role="alert"></div>
 
-          <button type="submit" class="btn btn--brass btn--wide" id="booking-submit-btn">
-            Request Reservation
+          <button type="submit" class="btn btn--primary btn--wide" id="booking-submit-btn">
+            Send Reservation Request
           </button>
         </form>
 
-        <div class="booking-confirm" id="booking-confirm">
-          <div class="booking-confirm__mark">✓</div>
-          <h3 class="booking-confirm__title">Inquiry Received</h3>
-          <div class="booking-confirm__ref" id="confirm-ref">CRS-2026-0000</div>
-          <p class="booking-confirm__text" id="confirm-summary">
-            Thank you for choosing The Corus Hotel, Connaught Place. Our reservations desk will confirm live availability shortly.
+        <div class="confirm-view" id="confirm-view">
+          <div class="confirm-view__mark">✓</div>
+          <h3 class="confirm-view__title">Request Received</h3>
+          <div class="confirm-view__ref" id="confirm-ref">CRS-2026-0000</div>
+          <p class="confirm-view__text" id="confirm-summary"></p>
+          <p class="confirm-view__text" style="font-size: 0.8rem; color: var(--ink-muted); margin-top: -1rem;">
+            For immediate confirmation, call 011-43652222 / +91 98183 10055 or email info@hotelcorus.com.
           </p>
-          <p class="booking-confirm__text" style="font-size: 0.78rem; color: var(--taupe); margin-top: -1rem;">
-            For immediate assistance, call 011-43652222 / +91 98183 10055 or email info@hotelcorus.com.
-          </p>
-          <button type="button" class="btn btn--ghost btn--wide" id="confirm-done-btn">Return to Experience</button>
+          <button type="button" class="btn btn--outline btn--wide" id="confirm-done-btn">Return to Hotel</button>
         </div>
       </div>
     </div>
   </div>
 
-  <script type="module" src="./main.js"></script>
+  <script src="./main.js"></script>
 </body>
 </html>
